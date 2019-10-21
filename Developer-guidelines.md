@@ -11,7 +11,7 @@ When contributing to this library, please consider the following:
 
 ### Workflow
 1. Pick a To Do and create a branch to work on it
-2. Import/edit code as need be and comment the changes when comitting
+2. Import/edit code on the branch as need be and comment the changes when comitting
 3. Push to GitHub
-4. When you feel you're don: open a pull request for review
+4. When you feel you're done: open a pull request for review
 5. Once approved: merge the pull request into master, delete the branch and you're done!
