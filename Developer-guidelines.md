@@ -4,10 +4,10 @@ When contributing to this library, please consider the following:
 
 ### Philosophy
 * Build tools that you want others to build for you
-* Prioritise working software over comprehensive documentation (but do include essential information in function headers)
+* Prioritise working software over comprehensive documentation (but do include essential information on parameters and call sequence in the function docstring headers)
 * Create a minimum viable product (smallest tool that will do the job) first and develop further from there on
-* Design incrementally: commit (small) changes often
-* Anybody can fix anything: raise issues, take on To Do's and submit code you believe is useful for more people
+* Design incrementally: commit (small) changes often. It makes it easier to keep track of what you're doing and revert changes if need be.
+* Anybody can fix anything. This is a collaborative project, so take on any To Do you think you can tackle, raise issues if you find any and submit code you believe will be useful for more people.
 
 ### Workflow
 1. Pick **one** To Do and create a branch to work on it
