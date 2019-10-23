@@ -10,7 +10,8 @@ When contributing to this library, please consider the following:
 * Anybody can fix anything. This is a collaborative project, so take on any To Do you think you can tackle, raise issues if you find any and submit code you believe will be useful for more people.
 
 ### Workflow
-1. Pick one (and only one) To Do and create a branch to work on it
+0. Optional: Create an issue for a bug or missing feature (tag it with ISPy project so it automatically ends up on the project board).
+1. Pick one (**and only one**) To Do and create a branch to work on it
 2. Import/edit code on the branch as need be and comment the changes when comitting
 3. Push to GitHub
 4. When you feel you're done: open a pull request for review
