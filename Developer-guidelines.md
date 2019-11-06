@@ -16,3 +16,23 @@ When contributing to this library, please consider the following:
 3. Push to GitHub
 4. When you feel you're done: open a pull request for review
 5. Once approved: merge the pull request into master, delete the branch and you're done!
+
+### Developing
+* Link to your ISPy folder (the one you cloned from the git repository): `pip install --user -e .`, you need to do this only once, from your ISPy folder
+* Compile all the extensions in-place: `python setup.py build_ext --inplace`, you need to do this each time a C/C++/Fortran source file is modified
+* After making modifications, test the code by importing ISPy modules in a Python shell; your working directory does not need to be the same as the ISPy path (the ISPy module appears as if it was installed)
+
+### Packaging
+* Create a source package with `python setup.py sdist`, you will find the corresponding .tar.gz on the `dist` folder
+* Create a binary package with `python setup.py bdist`, you will find the corresponding .tar.gz on the `dist` folder
+* Making source and binary packages will automatically process C/C++ extensions with Cython
+* The version number of the packages is either dev-chksum, where chksum stands for the first 7 digits of the git snapshot checksum, or the number version x.x or x.x.x, if the git snapshot is tagged with vx.x or vx.x.x
+
+### Installing
+A regular installation can be made either from the source package or from the binary package with `pip install ISPy-version.tar.gz` or `pip install ISPy-version.linux-x86_64.tar.gz`.
+
+### Writing C/C++/Fortran extensions
+* Check the examples in the `examples` folder
+* When working from a git repository tree, C/C++ extensions will be automatically processed with Cython; you can use the `--nocython` option of `setup.py` to override this behaviour
+* When working from a source tree without a `.git` folder, the packaging scripts will assume that C/C++ extensions have already been processed and Cython will not be invoked; you can override this behaviour with the `--cythonize` option of `setup.py`
+* With the default behaviour, the end user does not need to have Cython installed in order to compile ISPy
