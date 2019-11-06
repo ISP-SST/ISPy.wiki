@@ -21,6 +21,7 @@ When contributing to this library, please consider the following:
 * Link to your ISPy folder (the one you cloned from the git repository): `pip install --user -e .`, you need to do this only once, from your ISPy folder
 * Compile all the extensions in-place: `python setup.py build_ext --inplace`, you need to do this each time a C/C++/Fortran source file is modified
 * After making modifications, test the code by importing ISPy modules in a Python shell; your working directory does not need to be the same as the ISPy path (the ISPy module appears as if it was installed)
+* Clean the source tree before comitting with `python setup.py clean`
 
 ### Packaging
 * Create a source package with `python setup.py sdist`, you will find the corresponding .tar.gz on the `dist` folder
