@@ -24,6 +24,7 @@ When contributing to this library, please consider the following:
 * Clean the source tree before comitting with `python setup.py clean`
 
 ### Packaging
+* Packages providing data files (other than Python/Fortran/C/C++ source code) must list them in the `package_data` file located in their root folder; one entry per line, patterns allowed (see the `hello_py` package in the `examples` folder)
 * Create a source package with `python setup.py sdist`, you will find the corresponding .tar.gz on the `dist` folder
 * Create a binary package with `python setup.py bdist`, you will find the corresponding .tar.gz on the `dist` folder
 * Making source and binary packages will automatically process C/C++ extensions with Cython
