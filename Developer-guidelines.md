@@ -38,3 +38,6 @@ A regular installation can be made either from the source package or from the bi
 * When working from a git repository tree, C/C++ extensions will be automatically processed with Cython; you can use the `--nocython` option of `setup.py` to override this behaviour
 * When working from a source tree without a `.git` folder, the packaging scripts will assume that C/C++ extensions have already been processed and Cython will not be invoked; you can override this behaviour with the `--cythonize` option of `setup.py`
 * With the default behaviour, the end user does not need to have Cython installed in order to compile ISPy
+
+### Updating the documentation - webpage
+Right now this step is manual. Run in the terminal the commands written https://github.com/ISP-SST/ISPy/docs/compile to create the new html files and copy the content of build/html to the branch "gh-pages".
